@@ -1,0 +1,4 @@
+database/healthcare.db
+__pycache__/
+*.pyc
+data/cleaned_healthcare.csv
